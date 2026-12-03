@@ -1,0 +1,25 @@
+name = "agentmemory"
+command = "cmd"
+args = [
+    "/c",
+    "npx",
+    "-y",
+    "@agentmemory/mcp",
+]
+scope = ["global"]
+agents = [
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "copilot",
+    "codex",
+    "opencode",
+    "gemini",
+    "antigravity",
+    "cline",
+]
+
+[env]
+AGENTMEMORY_SECRET = "${AGENTMEMORY_SECRET:-}"
+AGENTMEMORY_TOOLS = "${AGENTMEMORY_TOOLS:-all}"
+AGENTMEMORY_URL = "${AGENTMEMORY_URL:-http://localhost:3111}"
