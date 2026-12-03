@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "type": "mcp",
+  "id": "agentmemory",
+  "name": "agentmemory",
+  "description": "",
+  "remark": "",
+  "version": "0.0.1",
+  "deleted": false,
+  "contentDigest": "sha256:0ce10e13e72ccf331569eafa91073b6aaa96b559560d86772097d51f4d1da14d",
+  "entry": null,
+  "createdAt": 1796283588,
+  "updatedAt": 1796283588,
+  "baseGlobalVersion": null,
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "copilot",
+    "codex",
+    "opencode",
+    "gemini",
+    "antigravity",
+    "cline"
+  ],
+  "largeFiles": []
+}
