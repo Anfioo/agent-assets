@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "type": "skill",
+  "id": "skill-creator",
+  "name": "skill-creator",
+  "description": "",
+  "remark": "",
+  "version": "0.0.1",
+  "deleted": false,
+  "contentDigest": "sha256:850ebcf70219fea70288b2ef30644c54f1a786e333a3dac8f5d0a0b09d641fc0",
+  "entry": "SKILL.md",
+  "createdAt": 1796283729,
+  "updatedAt": 1796283729,
+  "baseGlobalVersion": null,
+  "supportedAgents": [
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "copilot",
+    "codex",
+    "opencode",
+    "gemini",
+    "antigravity",
+    "cline"
+  ],
+  "largeFiles": []
+}
